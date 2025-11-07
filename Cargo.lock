@@ -10,7 +10,7 @@ dependencies = [
  "asset_overlay",
  "cc",
  "ctor",
- "modutils 0.1.0",
+ "modutils",
  "ndk",
  "ndk-sys",
 ]
@@ -52,7 +52,7 @@ name = "asset_overlay"
 version = "0.1.0"
 dependencies = [
  "libc",
- "modutils 0.1.0 (git+https://github.com/mcbegamerxx954/modutils)",
+ "modutils",
  "ndk",
  "ndk-sys",
  "plt-rs",
@@ -329,19 +329,6 @@ name = "minimal-lexical"
 version = "0.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "68354c5c6bd36d73ff3feceb05efa59b6acb7626617f4962be322a825e61f79a"
-
-[[package]]
-name = "modutils"
-version = "0.1.0"
-dependencies = [
- "atoi",
- "bhook",
- "bstr",
- "page_size",
- "plt-rs",
- "proc-maps",
- "region",
-]
 
 [[package]]
 name = "modutils"

@@ -7,7 +7,7 @@ edition = "2021"
 android_logger = { version = "0.15.0", default-features = false }
 asset_overlay = { version = "0.1.0", path = "../asset_overlay" }
 ctor = "0.4.1"
-modutils = { version = "0.1.0", path = "../modutils" }
+modutils = { version = "0.1.0", git = "https://github.com/mcbegamerxx954/modutils" }
 ndk = "0.9.0"
 ndk-sys = "0.6.0"
 
