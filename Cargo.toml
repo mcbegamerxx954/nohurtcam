@@ -1,0 +1,33 @@
+[package]
+name = "NoHurtCam"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+android_logger = { version = "0.15.0", default-features = false }
+asset_overlay = { version = "0.1.0", path = "../asset_overlay" }
+ctor = "0.4.1"
+modutils = { version = "0.1.0", path = "../modutils" }
+ndk = "0.9.0"
+ndk-sys = "0.6.0"
+
+[profile.release]
+# This lib gets called from nowhere and so unwinding = crash
+panic = "abort"
+
+[profile.githubci]
+inherits = "release"
+strip = true
+lto = true 
+codegen-units = 1 
+debug = false
+panic = "abort"
+
+[lib]
+crate-type = ["cdylib"]
+
+[build-dependencies]
+cc = "1.1.24"
+[lints.clippy]
+indexing_slicing = "deny"
+unwrap_used = "deny"
